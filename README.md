@@ -1,2 +1,5 @@
-# codeaibc-hibaaa-crumb-and-chai-bakery
-crumb-and-chai-bakery by Hiba Rashid
+# crumb-and-chai-bakery
+
+Built by **Hiba Rashid** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/hibaaa/crumb-and-chai-bakery/
